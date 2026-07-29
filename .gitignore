@@ -15,6 +15,7 @@ build/
 dist/
 coverage/
 artifacts/
+frontend/.data/
 backend/contracts/cache/
 !frontend/src/server/cache/
 !frontend/src/server/cache/**
@@ -25,8 +26,6 @@ soroban/target/
 **/target/
 
 # env and secrets
-.env
-.env.*
 frontend/.env
 frontend/.env.*
 backend/.env
@@ -49,3 +48,4 @@ yarn-error.log*
 
 # local git backups
 .git-frontend-backup/
+config.bat
